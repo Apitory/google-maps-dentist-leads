@@ -68,7 +68,7 @@ No contact found → no lead charge. No website → no lead charge. You never pa
 
 **[Google Maps Dentist Leads — Apify Store](https://apify.com/apitory/google-maps-dentist-leads)**
 
-Public data only: the Actor collects contact details that businesses publish on Google Maps and on their own websites. Two honest limits from the listing: website fetching is plain HTTP, so a minority of sites that block datacenter IPs or hide contacts behind JavaScript come back with empty contact arrays (and are not charged as leads); and phone numbers found in page text rather than `tel:` links can include false positives — treat text-only numbers as unverified. Support: apitoryhq@gmail.com.
+Public data only: the Actor collects contact details that businesses publish on Google Maps and on their own websites. Two honest limits from the listing: website fetching is plain HTTP, so a minority of sites that block datacenter IPs or hide contacts behind JavaScript come back with empty contact arrays (and are not charged as leads); and phone numbers found in page text rather than `tel:` links can include false positives — treat text-only numbers as unverified. Support: support@apitory.com.
 
 ---
 
